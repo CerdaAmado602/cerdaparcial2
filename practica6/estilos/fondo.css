@@ -1,0 +1,51 @@
+body{
+	background: url("../img/fondo.webp");
+	font-family: verdana;
+}
+
+ header, main , footer{
+ 	background: white;
+ 	width: 70%;
+ 	margin:10px auto;
+ 	padding: 15px;
+ 	border-radius: 20px;
+ }	
+
+
+ /*Centrar texto en header y footer*/
+
+
+ header, footer{
+ 	text-align: center;
+ }
+
+ /*Texto de caja main, justificado y con mayor
+ interlineado*/
+
+main p{
+	text-align: justify;
+	line-height: 32px;
+}
+
+
+main:hover{
+	background: black;
+	color: yellow;
+}
+
+footer:hover{
+	background: darkblue;
+	color:white;
+}
+
+header:hover{
+	background:black;
+	color:yellow ;
+}
+
+footer a{
+	margin: 20px;
+    color: red;
+    border:1px solid black;
+    transition: 1s;
+}
